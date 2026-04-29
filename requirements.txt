@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+imbalanced-learn
+torch
+pytorch-tabnet
+flask
+joblib

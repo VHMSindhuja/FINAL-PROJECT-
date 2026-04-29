@@ -1,0 +1,96 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+
+    /* New Attractive Background */
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+
+    color: white;   /* 🔥 makes all text white */
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.1);
+    width: 450px;
+    padding: 30px;
+    border-radius: 20px;
+
+    backdrop-filter: blur(10px);
+
+    box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+}
+
+h2, label {
+    color: white;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input, select {
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+
+    background: rgba(255,255,255,0.2);
+    color: white;
+}
+
+/* Placeholder text */
+input::placeholder {
+    color: #ddd;
+}
+
+button {
+    padding: 12px;
+    background: linear-gradient(45deg, #00c6ff, #0072ff);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+
+.result-box {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+    display: none;
+}
+
+.high-risk {
+    background: #ff4d4d;
+    color: white;
+}
+
+.moderate-risk {
+    background: #ff9800;
+    color: white;
+}
+
+.low-risk {
+    background: #4CAF50;
+    color: white;
+}
+select {
+    color: white;
+}
+
+select option {
+    color: black;
+    background: white;
+}
